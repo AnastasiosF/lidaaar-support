@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LiDaaar Support · 3D scanning on iPhone</title>
+<meta name="description" content="Get help scanning objects, exporting 3D models and restoring purchases in LiDaaar for iPhone.">
+<link rel="icon" href="vase.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="brand" href="./"><img src="vase.jpg" width="40" height="40" alt="">LiDaaar</a>
+<nav><a href="#contact">Contact</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<main>
+<div class="hero">
+<div>
+<small>LiDaaar support</small>
+<h1>How can we help?</h1>
+<p>Find answers about 3D scanning, sharing your models and managing purchases.</p>
+<label class="search" hidden>
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#68ffce" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+<input type="search" aria-label="Search help topics" placeholder="Search for a topic or file format">
+</label>
+</div>
+<img class="art" src="vase.jpg" width="1024" height="1024" alt="">
+</div>
+<div class="layout">
+<aside aria-label="Help topics"><strong>On this page</strong>
+<a href="#purchases">Purchases</a><a href="#scanning">Scanning</a><a href="#exports">Export formats</a><a href="#storage">Saved scans</a>
+</aside>
+<div>
+<p role="status" hidden></p>
+<section id="purchases">
+<h2>Purchases</h2>
+<details><summary>Why do I only see “Restore lifetime purchase”?</summary>
+<p>Your first scan is free to export. Open <b>My scans</b>, tap the share icon and choose USDZ, then finish <b>Save to Files</b>. Open a different saved scan and tap its share icon to see the purchase options. Sharing the same scan again or canceling the share sheet won’t trigger a purchase.</p></details>
+<details><summary>What does a single export cover?</summary>
+<p>One credit unlocks the next new scan you successfully share. You can export that scan again in all five formats. If you have an unused credit, you’ll see the formats directly. A rescan saved as a new model counts as a separate scan.</p></details>
+<details><summary>How do I restore lifetime access?</summary>
+<p>Use the Apple Account you used for the purchase. Open <b>My scans</b>, tap a share icon and choose <b>Restore lifetime purchase</b>. If the home screen says “Unlimited exports unlocked,” you already have access. Lifetime access covers all scans without a subscription.</p></details>
+<details><summary>What if prices are unavailable or a purchase is pending?</summary>
+<p>Check your internet connection and App Store sign-in, then tap <b>Prices unavailable. Retry</b>. If approval is pending, wait for the result before buying again. If a completed purchase is missing, reopen LiDaaar and <a href="#contact">contact support</a> if it still doesn’t appear.</p></details>
+<details><summary>How do I request a refund?</summary>
+<p>Sign in at <a href="https://reportaproblem.apple.com/">Apple’s Report a Problem</a> with the Apple Account used for the purchase and select the item. Apple handles refund requests.</p></details>
+</section>
+<section id="scanning"><h2>Scanning</h2>
+<details><summary>Which iPhones can scan?</summary><p>You need iOS 18 or later, a LiDAR scanner and support for on-device Object Capture. If camera access is blocked, open <b>Settings → Apps → LiDaaar</b>, enable Camera and start a new scan.</p></details>
+<details><summary>Should I choose Object or One side?</summary><p>Choose <b>Object</b> for a freestanding subject. Keep it still and walk around it slowly, then repeat from a different height. Choose <b>One side</b> for a wall or relief. Move sideways in overlapping rows with the camera facing the surface.</p></details>
+<details><summary>Why does my scan have gaps?</summary><p>Use even light and a matte subject with visible texture. Glass and shiny or blank surfaces are difficult to reconstruct. Tap <b>Review scan</b> to check for gaps in the point cloud, then <b>Keep scanning</b> to capture missing angles. Keep LiDaaar open while the model builds.</p></details>
+</section>
+<section id="exports"><h2>Export formats</h2>
+<details><summary>Which format should I choose?</summary><p>Use <b>USDZ</b> to preserve textures, <b>OBJ</b> for mesh editing, or <b>DXF</b> for CAD tools that read triangular 3D faces. For printing, choose <b>3MF</b> to include units or <b>STL</b> for broad slicer compatibility.</p></details>
+<details><summary>How do I save a model for 3D printing?</summary><p>Save the model, open <b>My scans</b> and tap the share icon. Choose STL or 3MF, check the dimensions, then tap <b>Share → Save to Files</b>. Import STL in millimeters. Check for holes and add thickness to one-sided surfaces before slicing.</p></details>
+</section>
+<section id="storage"><h2>Saved scans</h2>
+<details><summary>How do I rescan or delete a model?</summary><p>In <b>My scans</b>, tap the camera with circular arrows to rescan. If you kept the original photos, LiDaaar can reuse them. To delete a model and its retained photos, swipe left and confirm <b>Delete</b>. Copies already shared or exported remain separate.</p></details>
+<details><summary>What happens if I delete the app?</summary><p>Export important models to a location outside LiDaaar before deleting the app. Models, retained photos, unused credits and single-scan unlocks are stored locally and can be lost. Restoring a lifetime purchase restores access, not deleted files.</p></details>
+</section>
+<section id="contact"><h2>Contact support</h2>
+<p>Include your iPhone model, iOS version and what happened. Leave out personal photos, payment details and passwords.</p>
+<p>Support requests are public and require a GitHub account. Anastasios Fortis handles reports on GitHub.</p><a class="button" href="https://github.com/AnastasiosF/lidaaar-support/issues/new">Open a support issue ↗</a>
+</section>
+</div></div>
+</main>
+<footer><span>© 2026 Anastasios Fortis</span><a href="privacy.html">Privacy policy</a></footer>
+<script src="help.js"></script>
+</body></html>
